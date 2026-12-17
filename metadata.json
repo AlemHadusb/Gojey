@@ -1,0 +1,6 @@
+{
+  "name": "ጎጀይ ዕቁብ",
+  "description": "ጎጀይ ዕቁብ (GOJEY EQUB) - 100% Offline Community Equb Management Application",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
